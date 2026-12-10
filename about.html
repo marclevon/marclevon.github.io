@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Mumkai</title>
+    <style>
+        :root {
+            --bg-color: #0d0d0d;
+            --text-main: #f0f0f0;
+            --text-muted: #888888;
+            --accent-color: #9e292e;
+            --border-color: #262626;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        .top-nav {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            padding: 15px 0;
+            background: #0a0a0a;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .top-nav a {
+            color: var(--text-main);
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+            transition: color 0.2s;
+        }
+
+        .top-nav a:hover {
+            color: var(--accent-color);
+        }
+
+        .about-container {
+            max-width: 850px;
+            margin: 60px auto;
+            padding: 0 20px;
+            display: flex;
+            align-items: flex-start;
+            gap: 40px;
+        }
+
+        .headshot {
+            width: 300px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 2px solid var(--accent-color);
+            flex-shrink: 0;
+        }
+
+        .bio-content h1 {
+            margin-top: 0;
+            color: var(--accent-color);
+            font-size: 2rem;
+            letter-spacing: 1px;
+        }
+
+        .bio-content p {
+            margin-bottom: 18px;
+            font-size: 1.05rem;
+            color: var(--text-main);
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            border-top: 1px solid var(--border-color);
+            margin-top: 80px;
+        }
+
+        /* Stacks vertically on mobile */
+        @media (max-width: 768px) {
+            .about-container {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+                margin: 40px auto;
+            }
+
+            .headshot {
+                width: 240px;
+                height: 240px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="top-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+    </nav>
+
+    <main class="about-container">
+        <!-- Upload your headshot to your images/ folder and update the filename below -->
+        <img src="images/headshot.jpg" alt="Marc Mumcian" class="headshot">
+        
+        <div class="bio-content">
+            <h1>About</h1>
+            <p>Marc Mumcian is a Los Angeles-based upright and electric bassist, audio engineer, and
+music producer. He holds a B.M. from CSU Long Beach’s Bob Cole Conservatory,
+where he served as a principal bassist and was named a Distinguished Musician in
+Strings. His orchestral career highlights include performing at Walt Disney Concert Hall
+with the Idyllwild Symphony Orchestra (2005–2007) and with the Orchestra at Temple
+Square in 2018, featuring Mendelssohn’s Violin Concerto and Beethoven’s 5th
+Symphony. He was also selected to join the 25th anniversary season of the Cascade
+Festival of Music in Bend, Oregon, under conductor Murray Sidlin alongside guest
+soloist Lynn Harrell (2006). During his 14-year tenure with the Golden State Pops
+Orchestra, Marc performed live film scores alongside renowned composers such as
+Hans Zimmer, Alan Silvestri, Danny Elfman, Christopher Young, Austin Wintory, and
+John Debney, and has subbed with the American Youth Symphony (AMS). Beyond the
+symphonic stage, his credits include musical theatre productions (Newsies, Freaky
+Friday, Bye Bye Birdie, The Addams Family, and Les Misérables), Carlos López
+Estrada’s multimedia show DED! at the Matrix Theatre, and an on-screen funk band
+appearance on the hit TV series How I Met Your Mother. When he isn&#39;t on stage or in
+the pit, Marc records and produces multi-genre projects from his home studio under the
+moniker Mumkai.</p>
+            <p>Add a second paragraph here if needed.</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Mumkai. All Rights Reserved. Hosted via GitHub Pages.</p>
+    </footer>
+
+</body>
+</html>
